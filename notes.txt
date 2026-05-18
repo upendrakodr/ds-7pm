@@ -1,2 +1,14 @@
 welcome  to github
 visual studio : https://code.visualstudio.com/download
+in this course 
+1.python
+2.statisics
+3.ml
+4.deep learning
+5.nlp
+6.gen ai
+7.agentic ai
+8.mlops
+9.three project
+comm/nedical/agentic
+integration(spring boot/data science/reactjs)
